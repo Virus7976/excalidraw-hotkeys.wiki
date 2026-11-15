@@ -18,11 +18,15 @@ Select a box and press `Tab`. A new box appears with an arrow from yours, and yo
 
 `Ctrl+Alt+A` ties the selected shapes together with arrows, in the order they sit.
 
+Leader, `N`, `T` tidies the whole map, so no branch overlaps another. Leader, `N`, `F` folds a branch: the boxes under the selected box hide, and a small `+3` says how many. The same key shows them again, next to the box even if you moved it.
+
+![Tidy and fold](https://raw.githubusercontent.com/Virus7976/excalidraw-hotkeys/main/docs/media/0.8.0-mindmap.gif)
+
 ## Arrows that look hand-placed
 
 Every arrow this plugin draws (mind map, connect, duplicate) leaves from the sides that face each other, from the middle of each side, with a small gap. When the shapes are in line it is straight. When they are not, it is a soft S-curve, like a hand-drawn map. Choose Curved, Straight, Elbow or Like my pen in Settings → Moving and sizing → Arrow style.
 
-When a shape moves (line up, spread, grid, swap), its arrows are laid fresh the same way, so they never end up cutting across a box. An arrow you drew with your own bends keeps them and stretches.
+When a shape moves (line up, spread, grid, swap), its arrows are laid fresh the same way, so they never end up cutting across a box. An arrow you drew with your own bends keeps them and stretches. This also works when you drag a shape with the mouse (turn it off in Settings → Moving and sizing).
 
 ## Shapes and arrows
 
@@ -53,11 +57,25 @@ It lines things up the way you see them:
 - Shapes too big to have gaps between them get evenly spaced middles.
 - Locked things never move.
 
+Leader, `L`, `L` lays the selection out as a **flowchart** (`F`, in a row with arrows), a **timeline** (`T`), a **kanban board** (`K`, three columns) or a **2×2 grid** (`M`).
+
+![Layouts](https://raw.githubusercontent.com/Virus7976/excalidraw-hotkeys/main/docs/media/0.8.0-layouts.gif)
+
 Moves glide into place, and each one is one undo step. Change the speed, or turn the glide off, in Settings → Moving and sizing.
 
 ## Select, turn, lock, link and frames
 
 With the leader key: `M` selects everything like the selected shape (same pen colour, fill, type or style). `U` turns, flips and locks. `I` links the selection to a note, with the smart search. `G` puts the selection in a frame, and jumps from frame to frame like slides.
+
+## Copy as an image
+
+Leader, `Y`, `I` copies the selection as a PNG, or the whole drawing when nothing is selected. Leader, `Y`, `N` saves the PNG and adds it to the end of a note you pick.
+
+## Phones and tablets
+
+Obsidian on a phone or tablet has no keyboard shortcuts, so the plugin keeps to a light version there. A ⚡ button in the drawing's top row opens every action, with the same names as the leader menu. It leaves out what Excalidraw's own bar already has (colours, line, font), and it takes no room from the drawing. With a keyboard (a tablet keyboard cover, DeX), turn on **Settings → Excalidraw Hotkeys → I use a keyboard on this device** to get all the keys on that device.
+
+![The one button on a phone](https://raw.githubusercontent.com/Virus7976/excalidraw-hotkeys/main/docs/media/0.8.0-phone.gif)
 
 ## Stamps
 
