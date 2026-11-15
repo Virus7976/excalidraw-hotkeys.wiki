@@ -1,4 +1,3 @@
-
 The suggested keys are all under the left hand, so the right hand stays on the mouse or pen.
 
 - **Alt + key** does a thing.
@@ -22,8 +21,16 @@ The suggested keys are all under the left hand, so the right hand stays on the m
 | **Shapes** | |
 | Cycle sketchiness (clean, sketchy, very sketchy) | `Alt+S`, back `Alt+Shift+S` |
 | Round or sharp corners | `Ctrl+Alt+R` |
+| Pick a look for the whole drawing | `` ` K L `` |
+| Label an arrow | `` ` R L `` |
 | **Mind map and connect** | |
 | Connect the selected shapes with arrows | `Ctrl+Alt+A` |
+| Move a box up / down among its siblings | `Alt+Up` / `Alt+Down` |
+| Move a box up a level / under the box above | `Alt+Left` / `Alt+Right` |
+| Paste a list as a mind map / copy the map as a list | `` ` N V `` / `` ` N Y `` |
+| Put the map in a note as a list | `` ` N I `` |
+| Tidy the map / fold a branch | `` ` N T `` / `` ` N F `` |
+| Fold all / open all | `` ` N Z `` / `` ` N O `` |
 | **Style** | |
 | Copy style / Paste style | `Ctrl+Alt+C` / `Ctrl+Alt+V` |
 | **Text** | |
